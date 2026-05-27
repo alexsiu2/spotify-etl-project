@@ -1,0 +1,9 @@
+certifi==2026.5.20
+duckdb==1.5.3
+musicbrainzngs==0.7.1
+numpy==2.4.6
+pandas==3.0.3
+plotly==6.7.0
+python-dotenv==1.2.2
+requests==2.32.3
+spotipy==2.26.0

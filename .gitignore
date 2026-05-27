@@ -1,3 +1,6 @@
+# macOS
+.DS_Store
+
 # Secrets & credentials
 .env
 .cache
@@ -7,6 +10,14 @@
 .venv/
 venv/
 env/
+
+# Data files (personal listening data)
+*.csv
+*.duckdb
+*.duckdb.wal
+
+# Claude Code
+.claude/
 
 # Jupyter
 .ipynb_checkpoints/
